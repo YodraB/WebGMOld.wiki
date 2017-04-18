@@ -1,3 +1,4 @@
+* finish ReadMe
 * actual app documentation
 * contributing guidelines
 * code of conduct
