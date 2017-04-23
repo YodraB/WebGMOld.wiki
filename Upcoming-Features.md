@@ -1,7 +1,7 @@
 **Coming Soon**
 
 * Roll custom dice (# dice # sides)
-* Absract damage (injury scale)
+* Abstract damage (injury scale)
 * Name generator
 * Item generator(s)
 * Setting generator
