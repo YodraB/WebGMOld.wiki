@@ -1,14 +1,12 @@
 **Coming Soon**
 
 * Roll custom dice (# dice # sides)
-* Abstract damage (injury scale)
 * Name generator
-* Item generator(s)
-* Setting generator
-* Event generator
 * Quest generator
 
 **Coming Eventually**
+* Magic item generator
+* Weapon generator 
 * Idea icons
 * Genre/genre mashup generator
 * Prompt generator
