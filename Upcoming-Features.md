@@ -1,6 +1,5 @@
 **Coming Soon**
 
-* Roll custom dice (# dice # sides)
 * Name generator
 * Quest generator
 
