@@ -1,7 +1,7 @@
 Welcome to the WebGM wiki!
 
 Currently working on:
-- Abstract damage
+- Full Glyph support for abstract idea generator
 
 Current documentation includes:
 - [List of upcoming features](https://github.com/YodraB/WebGM/wiki/Upcoming-Features)
