@@ -6,7 +6,6 @@
 **Coming Eventually**
 * Magic item generator
 * Weapon generator 
-* Idea icons
 * Genre/genre mashup generator
 * Prompt generator
 * Draw a card
