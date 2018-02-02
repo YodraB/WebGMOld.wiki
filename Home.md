@@ -1,7 +1,7 @@
 Welcome to the WebGM wiki!
 
 Currently working on:
-- Full Glyph support for random glyph generator
+- Documentation Improvements
 
 Current documentation includes:
 - [List of upcoming features](https://github.com/YodraB/WebGM/wiki/Upcoming-Features)
