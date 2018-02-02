@@ -12,3 +12,11 @@ The main text box is the most obvious feature of WebGM, and is central to its fu
 The Yes/No button runs on the principles of [the Freeform/Universal RPG](http://perilplanet.com/fu-rpg/), with some differences. As in the original, clicking the button will result in a yes or no answer, sometimes with an addendum such as "and..." or "but...", which determines additional results. For example, "yes, and..." would answer the question with a yes, but also suggest that an additional _good_ thing happened. Conversely, "yes, but..." would suggest an additional _bad_ thing happened. However, new to WebGM is the "because..." addendum, which suggests an unusual or surprising reason why the answer turned out to be what it was. Basically the "because..." addendum acts as a wildcard, asking you to connect the answer to other events. 
 
 Next to the Yes/No button you will see a slider, with text specifying a percentage. By default the slider is set to the exact middle, or 50% yes. Dragging the slider up and down will change the chance that the answer to your question will be yes or no, with the chance of it being yes being displayed as text. In this way you can ask questions for which the likelihood is not a straight 50/50 chance. 
+
+## Rolling Dice
+
+The default result when you click the "roll dice" button is to roll 1d20. The number of dice being rolled and the number of sides for dice can be fairly easily changed by typing numbers into the text boxes labeled respectively. Entering text other than a number into these boxes will cause the roll dice button to return a blank result!
+
+The F/F dice button rolls Fudge/Fate dice in the normal way, as described by the rules of [Fudge](http://fudgerpg.com/) and [Fate](https://fate-srd.com/). 
+
+In this way the use of arbitrary dice systems from any given RPG can be incorporated into your use of WebGM.
