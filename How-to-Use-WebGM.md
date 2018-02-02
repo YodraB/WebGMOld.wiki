@@ -13,10 +13,14 @@ The **Yes/No button** runs on the principles of [the Freeform/Universal RPG](htt
 
 Next to the Yes/No button you will see the **Yes/No slider**, with text specifying a percentage. By default the slider is set to the exact middle, or 50% yes. Dragging the slider up and down will change the chance that the answer to your question will be yes or no, with the chance of it being yes being displayed as text. In this way you can ask questions for which the likelihood is not a straight 50/50 chance. 
 
-## Rolling Dice
+## Roll Dice and F/F Dice
 
 The default result when you click the **roll dice button** is to roll 1d20. The number of dice being rolled and the number of sides for dice can be fairly easily changed by typing numbers into the text boxes labeled respectively. Entering text other than a number into these boxes will cause the roll dice button to return a blank result!
 
 The **F/F dice button** rolls Fudge/Fate dice in the normal way, as described by the rules of [Fudge](http://fudgerpg.com/) and [Fate](https://fate-srd.com/). 
 
 In this way the use of arbitrary dice systems from any given RPG can be incorporated into your use of WebGM.
+
+## Damage and Slider
+
+Pressing the **damage button** with produce a description of abstract (systemless) damage, including severity and location of injury. Next to the damage button you will see a slider, with text specifying a danger level. Danger levels run from 0 through 10, with the default being 1. Dragging the slider to a given danger level will change the chances of certain degrees of damage when you push the damage button. Danger level 0 will dispense mostly negligible injuries, whereas danger level 10 has a fairly large chance of dealing a fatal injury in one blow. 
