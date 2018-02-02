@@ -1,5 +1,5 @@
 # Introduction
-The goal of WebGM is to provide a high degree of randomness to idea generation while also having consistent and clear expectations for what sort of idea is likely to result. From that point of view the operation of most of the program is quite straightforward: press the button labeled with the type of idea you want, and such an idea will be generated. Nevertheless, in the interest of completeness and ease of use, a thorough how-to guide is **coming here**.
+The goal of WebGM is to provide a high degree of randomness to idea generation while also having consistent and clear expectations for what sort of idea is likely to result. From that point of view the operation of most of the program is quite straightforward: press the button labeled with the type of idea you want, and such an idea will be generated. Nevertheless, in the interest of completeness and ease of use, a thorough how-to guide is **under construction**.
 
 # Features
 
