@@ -1,6 +1,5 @@
 **Coming Soon**
 
-* Name generator
 * Quest generator
 
 **Coming Eventually**
