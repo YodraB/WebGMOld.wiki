@@ -1,6 +1,6 @@
 **Coming Soon**
 
-* Quest generator
+* Fantasy Enemy Generator
 
 **Coming Eventually**
 * Magic item generator
