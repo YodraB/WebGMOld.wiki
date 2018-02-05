@@ -1,10 +1,9 @@
 **Coming Soon**
 
-* Genre/genre mashup generator
+* Weapon generator
 
 **Coming Eventually**
-* Magic item generator
-* Weapon generator 
+* Magic item generator 
 * Prompt generator
 * Draw a card
 * Planet generator
