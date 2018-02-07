@@ -1,5 +1,5 @@
 **Coming Soon**
-* Sci-fi idea generator
+* ???
 
 **Coming Eventually**
 * Weapon generator
