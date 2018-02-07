@@ -1,8 +1,8 @@
 **Coming Soon**
-
-* Weapon generator
+* Sci-fi idea generator
 
 **Coming Eventually**
+* Weapon generator
 * Magic item generator 
 * Prompt generator
 * Draw a card
